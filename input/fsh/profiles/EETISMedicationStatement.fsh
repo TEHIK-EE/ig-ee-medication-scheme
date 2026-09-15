@@ -56,7 +56,7 @@ Description: "Ravimiskeemi rida. One or more Medication Statements form patient'
 //* category[statementOriginCategory].coding.system = $ravimi-andmete-tyyp
 * category[statementOriginCategory] ^short = "Category defining the origin of MedicationStatement. USED ONLY when medication scheme line is based on patient's statement."
 * category[statementOriginCategory] ^definition = "Seda kategooriat kasutada AINULT juhul, kui ravimiskeemi rida genereeritakse patsiendi sõnul. Kasutada koodi |ASK| loendist ravimi-andmete-tyyp. Retseptikeskuse retseptidest loodud ravimiskeemi rea puhul jääb see kategooria TÜHJAKS."
-* medication only CodeableReference(EETISMedicationEPC or EETISMedicationExtemporal)
+* medication only CodeableReference(EETISMedicationEPC or EETISMedicationExtemporal or EETISMedicationExtemporalPackageBased)
 * subject only Reference($ee-mpi-patient)
 * encounter ..0
 * effective[x] 1..1
