@@ -58,8 +58,8 @@ jurisdiction: urn:iso:std:iso:3166#EE "Estonia"
 dependencies:
   hl7.fhir.uv.extensions: current
   ee.fhir.base: 2.0.0
-  ee.fhir.mpi: 1.5.0
-#  hl7.fhir.ee.mpi: current 
+  ee.fhir.mpi: 1.6.0
+  ee.fhir.spd: 1.0.0 
 
 # The global property corresponds to the IG.global property, but it
 # uses the type as the YAML key and the profile as its value. Since
@@ -152,6 +152,8 @@ pages:
     title: Permissions  
   grouping.md:
     title: Grouping logic
+  search.xml:
+    title: Search
 
 # The ImplementationGuide resource defines several other properties
 # not represented above. These properties can be used as-is and
