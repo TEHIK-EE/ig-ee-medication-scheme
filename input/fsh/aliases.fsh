@@ -88,14 +88,14 @@ Alias: $autoriseerimismooduli-kasutajarollid-VS = https://fhir.ee/ValueSet/autor
 Alias: $autoriseerimismooduli-kasutajarollid = https://fhir.ee/CodeSystem/autoriseerimismooduli-kasutajarollid
 Alias: $tis-fhir-identifikaatorid = https://fhir.ee/CodeSystem/tis-fhir-identifikaatorid
 
-Alias: $retseptikeskus-retsept = https://fhir.ee/CodeSystem/tis-fhir-identifikaatorid#retseptikeskus-retsept
-Alias: $ravimiregister-pakend = https://fhir.ee/CodeSystem/tis-fhir-identifikaatorid#ravimiregister-pakend
+Alias: $retseptikeskus-retsept = https://fhir.ee/CodeSystem/tis-fhir-identifikaatorid/retseptikeskus-retsept
+Alias: $ravimiregister-pakend = http://ravimiregister.ee/pakendid
 Alias: $ravimiskeemi-rea-ajajoone-grupp = https://fhir.ee/CodeSystem/tis-fhir-identifikaatorid#ravimiskeemi-rea-ajajoone-grupp
 
 Alias: $drug-form-group = https://fhir.ee/CodeSystem/drug-form-group
-Alias: $drug-form-group-VS = https://fhir.ee/ValueSet/drug-form-group // https://www.drugformgroupvs.ee
+Alias: $drug-form-group-VS = https://fhir.ee/ValueSet/drug-form-group
 Alias: $failure-degree = https://fhir.ee/CodeSystem/failure-degree
-Alias: $failure-degree-VS = https://fhir.ee/ValueSet/failure-degree // https://www.failuredegreevs.ee
+Alias: $failure-degree-VS = https://fhir.ee/ValueSet/failure-degree 
 Alias: $additional-information = https://fhir.ee/CodeSystem/additional-information
 Alias: $additional-information-VS = https://fhir.ee/ValueSet/additional-information
 

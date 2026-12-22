@@ -8,6 +8,7 @@ Usage: #definition
 * url = "https://fhir.ee/OperationDefinition/Interactions"
 * version = "1.0.0"
 * name = "Interactions"
+//* id = "Medication-interactions"
 * title = "Find interactions for medications"
 * status = #active
 * kind = #operation
@@ -43,4 +44,4 @@ Usage: #definition
 * parameter[=].min = 1
 * parameter[=].max = "1"
 * parameter[=].documentation = "Found interactions"
-* parameter[=].type = #ClinicalUseDefinition
+* parameter[=].type = #Bundle
