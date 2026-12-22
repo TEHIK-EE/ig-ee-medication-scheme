@@ -20,8 +20,10 @@ Description: "Ravimiskeemi rida. One or more Medication Statements form patient'
     ExtensionEETISVerification named extensionEETISVerification 0..* and
     ExtensionEETISPrescriptionIntent named extensionEETISPrescriptionIntent 0..* and
     ExtensionEETISPrescriptionChange named ExtensionEETISPrescriptionChange 0..* and
-    ExtensionEETISGroupedItems named ExtensionEETISGroupedItems 0..*
+    ExtensionEETISGroupedItems named ExtensionEETISGroupedItems 0..* and
+    OffLabel named offLabel 0..1
 * extension[extensionEETISVerification] ^definition = "Optional Extension Element - found in all resources."
+* extension[offLabel] ^short = "(ee Müügiloaväline kasutamine) tähendab ametliku müügiloaga ravimi väljakirjutamist või kasutamist viisil, mida ei ole ravimi ametlikus infolehes (ravimi omaduste kokkuvõttes) kirjeldatud.)"
 * partOf only Reference(EETISMedicationStatement)
 * partOf ^type.extension.url = "http://hl7.org/fhir/StructureDefinition/structuredefinition-hierarchy"
 * partOf ^type.extension.valueBoolean = true
