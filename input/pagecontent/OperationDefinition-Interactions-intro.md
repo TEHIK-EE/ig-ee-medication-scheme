@@ -1,4 +1,4 @@
-# Koostoimete pärimine
+## Koostoimete pärimine
 URL: POST [base]/Medication/$interactions
 
 This is NOT an idempotent operation.

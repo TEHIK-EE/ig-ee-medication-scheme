@@ -1,4 +1,4 @@
-# Ravimiskeemi andmete pärimine
+## Ravimiskeemi andmete pärimine
 
 URL: GET [base]/MedicationStatement/$confirmed-medication-scheme?subject=Patient/12345
 

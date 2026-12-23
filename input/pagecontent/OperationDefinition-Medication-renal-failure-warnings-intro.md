@@ -1,4 +1,4 @@
-# Kirjeldus
+## Kirjeldus
 Neerufunktsiooni hoiatusi saab pärida kas patsiendi kehtiva ravimiskeemi kohta VÕI ühe lisatava ravimi kohta. Mõlemal juhul päritakse sisemiselt TIS-s olev patsiendi viimane eGFR näit, kontrollitakse, kas see on vastavalt äriloogikale aegunud ning võimalusel kasutatakse seda kehtivate hoiatuste pärimiseks. Juhul kui eGFR näit ei ole kehtiv, tagastatakse toimeaine(te) kohta kõige kõrgema tasemega leitud hoiatused.   
 
 - Andes ette ainult patsiendi viite - otsitakse hoiatusi patsiendi hetkel kehtivast ravimiskeemist

@@ -1,4 +1,4 @@
-# Kirjeldus
+## Kirjeldus
 Lisamise valideerimist päritakse uue ravimi lisamisel või kehtiva muutmisel. Selle operatsiooni käigus kontrollitakse kas sama ravimivormi ja toimeainetega ravim juba eksisteerib ravimiplaanis või mustandites.  Operatsiooni saab kasutada kas koos mustanditega või ilma. 
 
 Eesmärk on pakkuda klientsüsteemidele võimalust taaskasutada MedIN sisemist loogikat ja kontrolle ja vältida äriloogika dubleerimist.

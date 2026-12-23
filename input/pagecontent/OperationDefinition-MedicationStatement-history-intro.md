@@ -1,4 +1,4 @@
-# Ravimiskeemi ajaloo andmete pärimine
+## Ravimiskeemi ajaloo andmete pärimine
 
 Ravimiskeemi ajalugu näitab kõiki patsiendile kunagi määratud ravimeid, sh neid, mis on juba aegunud või annulleeritud.
 

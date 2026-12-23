@@ -1,4 +1,4 @@
-# Ravimiskeemi printvaate pärimine
+## Ravimiskeemi printvaate pärimine
 Ravimiskeemi printvaate operatsioon tagastab kasutajale html renderduse kinnitatud ravimiskeemist.
 ```
 URL: GET [base]/MedicationStatement/$printout?subject=Patient/12345&language=et
